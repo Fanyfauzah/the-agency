@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="797A859E-D53D-B65B-B8D6-1848E7F9C346">
+<createdBy>User</createdBy>
+<createdTime>2025-02-27 07:03:15 UTC</createdTime>
+<ownerDesignName>codelab 1 bs</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

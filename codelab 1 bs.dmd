@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="codelab 1 bs" id="E2931A39-8911-64ED-3597-ED1F6B689E96" version="3.5">
+<createdBy>User</createdBy>
+<createdTime>2025-02-27 07:03:14 UTC</createdTime>
+<ownerDesignName>codelab 1 bs</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>E2931A39-8911-64ED-3597-ED1F6B689E96</designId>
+</OSDM_Design>

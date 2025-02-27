@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C2D5E16E-43F3-231E-F229-E5FB94E96A63" name="pinjaman">
+<createdBy>User</createdBy>
+<createdTime>2025-02-27 07:08:48 UTC</createdTime>
+<ownerDesignName>codelab 1 bs</ownerDesignName>
+<engineerTo>
+<item key="DF482E3C-F290-B102-3EF0-76CA93396652" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID pinjaman " id="EDD07F6C-AF80-2A06-9683-C2D7EDBC72AE">
+<createdBy>User</createdBy>
+<createdTime>2025-02-27 07:09:18 UTC</createdTime>
+<ownerDesignName>codelab 1 bs</ownerDesignName>
+<engineerTo>
+<item key="DF482E3C-F290-B102-3EF0-76CA93396652" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID mobil" id="84123404-BC44-680A-B83A-2983797C107C">
+<createdBy>User</createdBy>
+<createdTime>2025-02-27 07:09:58 UTC</createdTime>
+<ownerDesignName>codelab 1 bs</ownerDesignName>
+<engineerTo>
+<item key="DF482E3C-F290-B102-3EF0-76CA93396652" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID pelanggan" id="8A449442-FAC0-26F4-530B-454346D21D5D">
+<createdBy>User</createdBy>
+<createdTime>2025-02-27 07:10:27 UTC</createdTime>
+<ownerDesignName>codelab 1 bs</ownerDesignName>
+<engineerTo>
+<item key="DF482E3C-F290-B102-3EF0-76CA93396652" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tanggal pinjaman" id="5A6B6FC3-D5F3-7C52-BE64-DB298D2FB161">
+<createdBy>User</createdBy>
+<createdTime>2025-02-27 07:11:07 UTC</createdTime>
+<ownerDesignName>codelab 1 bs</ownerDesignName>
+<engineerTo>
+<item key="DF482E3C-F290-B102-3EF0-76CA93396652" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>
