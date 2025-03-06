@@ -1,0 +1,82 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A398C77C-BDA5-C1D7-3CB5-0C101E627481" name="Mahasiswa">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:06:30 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Mahasiswa" id="7511F22B-0B80-4375-C9A2-F97AC8120949">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:06:50 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama" id="F1F7E5E0-1C8C-2FE0-427E-186233FD3DA3">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:08:10 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Tanggal_Lahir" id="037A221B-FB55-044F-D268-A5893DC7D1A3">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:09:47 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jurusan" id="E5F3BC72-AFEF-BE15-25F0-714F4963DBFB">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:10:22 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="81319315-AF83-8C2E-FF6C-694357E5AF78" name="Mahasiswa PK">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:25:10 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7511F22B-0B80-4375-C9A2-F97AC8120949</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

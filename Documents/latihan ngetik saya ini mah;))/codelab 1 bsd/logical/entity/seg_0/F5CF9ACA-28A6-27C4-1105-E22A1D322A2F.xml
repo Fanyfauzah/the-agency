@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F5CF9ACA-28A6-27C4-1105-E22A1D322A2F" name="Dosen">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:12:16 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Dosen" id="66401520-6CB2-4A03-D29B-F795FC315C60">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:12:57 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama" id="3103D63C-FE9E-6FDB-D1A0-62F54930D6F8">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:14:09 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Email" id="9D9750B3-F47A-3B71-B818-8D6E8E5233C1">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:14:51 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jabatan" id="4CDC281F-4160-2EE6-B13A-2B96AA8A6953">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:15:41 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Telpon" id="53708080-C32B-FD64-B378-1A18B642B5D9">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:17:32 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="47A191FD-728F-83B4-4017-B72DAE176194" name="Dosen PK">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:25:27 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>66401520-6CB2-4A03-D29B-F795FC315C60</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

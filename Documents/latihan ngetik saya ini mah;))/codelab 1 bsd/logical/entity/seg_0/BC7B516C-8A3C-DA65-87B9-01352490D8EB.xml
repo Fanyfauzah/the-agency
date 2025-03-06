@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="BC7B516C-8A3C-DA65-87B9-01352490D8EB" name="Jurusan">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:18:15 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Jurusan" id="55D46329-020C-98E8-2C23-EC49A5360861">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:18:33 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama_Jurusan" id="304B5EBA-55C1-FC67-8C63-6AE6F18C9934">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:19:16 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Kepala_Jurusan" id="164D3308-9369-B669-1F5B-DA31CF8355E3">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:19:53 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="650D3B23-EFE1-91FC-2BE7-3C1FC686F6EB" name="Jurusan PK">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:25:37 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>55D46329-020C-98E8-2C23-EC49A5360861</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8084EB2B-E311-F623-0DFB-30AF94CCF0F2" name="Mata Kuliah">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:20:42 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Mata_Kuliah" id="993527FE-0CDE-485D-4287-475AE9754908">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:21:16 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama_Mata_Kuliah" id="A487BF28-2F7C-797A-3242-85EFFAA8F4F3">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:23:19 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="SKS" id="A567E2F4-D9E6-AB5D-92E3-A4C97243B38A">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:24:09 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9B1214D8-E157-90EB-8036-3155473A09F5" name="Mata Kuliah PK">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:22:21 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<engineerTo>
+<item key="3BBAED03-3084-53DD-2E38-1BF1CE5D5BFF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>993527FE-0CDE-485D-4287-475AE9754908</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

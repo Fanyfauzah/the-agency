@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="B8A924FF-D2C5-F8F1-51DC-AB89F4FA44C9" mainViewID="193C7372-F3DC-D99E-E02C-6023B5A2BC2F">
+<createdBy>User</createdBy>
+<createdTime>2025-03-06 02:04:03 UTC</createdTime>
+<ownerDesignName>codelab 1 bsd</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
